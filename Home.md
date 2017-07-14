@@ -31,11 +31,11 @@ When the user clicks on the *Request type* (either for Scripture text or notes),
 
 ![top panel with API call](https://lh3.googleusercontent.com/CPOsOV3X2pQyC0FOYYmR8n-mBQERRBGq-oNvjmpRPxvGz20pWww9qEowk1evy84d_Qdf2gitkVF9qTLLQZNTKxNt5u55m1WkIzt9CVt00D3VdWMkEhfxsnng5GNAFYDJ2Jl_HJY7NQ1CHSpJkoDiIysopf0IMFYh3wJ-exE4IXK89wGZgFKKGM5OnMYBTEwBbOo6IwhU76hswvz1lzoGdwhLz-ceScDsOtkeW1A8N6gT7ju3-G2bMEq--QVHuc9Ly0HJIlOKAAn34XsbVX033d4PqLTn2kf_KS7Y9N_WU6GOlZfenSgyLWRap5LywQ9-UNSWVb-CvdcHHTPtfRtiPUG-LXqY0nhjmN-IYyCwPwcx-RM9820UoljHuHsuIUnDlbYx5FJZwemGhmgKRwPOfVPLLuxE7IilCERlHehAEKPa9KdbS13x5BCCJEo_Q4aCcdMq0979SL1u-tDWEHG4Zvz000SitUL3sI84PlolhFPK9tfTEX1BETB-WOXDSiYuY1I5SO8N3K91PHWcCt1nb-ulWW-Z2qZ1zoVlntWiqL2nC0SYbCMwuIeQ2MnbMu4PW6T2YW3TrZLYLdeHFml3EtXj8osmluh2THWWvGIgsxoTWRHqBxHi4xlS=w764-h179-no)
 
-[Scripture text GET requests](https://data-access-dev.paratext.org/#getText) will return the USX for an entire book unless the user specifies a chapter.
+[Scripture text GET requests](https://data-access-dev.paratext.org/#getText) return the USX for the specified book unless the user specifies a chapter.
 
 ![Scripture options](https://lh3.googleusercontent.com/XLMuhMllFuh0uanwSJVGVznJUqwApyN9mW68-9UOCFt7XdtAm4_ebde6jYAKQnSufYUaDguHaYj0uHIrGM2nJ8mqUp-mpmwEGT9mjet66cU1OyyCZiPK63XpqhUJqmwtTbw1_pCQyJd0gyIQja6rc8RlERrql5T9MrnYpVO7_HlQ14u4mtgmHtvciCRbkNtoc7ewBh3Gt7rrAv8V8jTy77Y3QVOOL4-oolQfvr-5meYIHCGhLrDS29ygu2ENCi5crqzjw3ffflPB5e5oPK3V_CyAOFoiHu8s5tFB-GSA2FCdiQnGkTu8ZQpgFn3l6E9jiJ2aOycXc5B4FPFlyG2L91TbudDmJois3lzAoTREWQh4rPaOgQwM4gqjrla3s4kc2_sp8DAbd55o1-NSjmUTtqqga3nt-zl-CkTTIn4s8poiBe8PuGCIw3h7cVug8u4YCtXzZQhdW1Gd2WgCPYDRekzjQVkPIhEJh56OjSzNpSY3irJ2g4TXRuJcf8RBxrgebKNbe8v_RwtNwSi77wYrF5lOTLqy6E3OVw_EIYVbtJOtwdNDEieMUZ11wtC13MDF8GQ4VrXMsv7ymbJyLsF7G3c3zgZohDXxN4lRoxJnROYIAf6ls2W6MLin=w550-h145-no)
 
-[Notes GET requests](https://data-access-dev.paratext.org/#getNotes) return all notes for the current books unless the user specifies only:
+[Notes GET requests](https://data-access-dev.paratext.org/#getNotes) return all notes for the specified book unless the user specifies only:
 * unresolved notes, 
 * notes within a chapter/verse range, and/or 
 * notes created on or after a specified date.
