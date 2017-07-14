@@ -4,7 +4,7 @@ The DataAccessApiDemo demonstrates all the Data Access API calls.
 
 ## Installation in Windows
 Download and install [NodeJs](https://nodejs.org/en/download)
-* Add the path to npm in your settings. On my system: C:\Program Files\nodejs
+Add the path to npm in your settings. On my system: C:\Program Files\nodejs
 
 Install electron from a command shell (which is running as administrator). For more details on installing electron see https://www.npmjs.com/package/electron.
 * npm install electron --save-dev
