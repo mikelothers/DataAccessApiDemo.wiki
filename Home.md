@@ -25,7 +25,7 @@ The DataAccessApiDemo demonstrates all the Data Access API calls. One requiremen
 
 ## Data Access API calls
 
-When you click on "Enter Paratext Registration", enter your Paratext username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should only be used in secure environments.
+When clicking on "Enter Paratext Registration", enter a valid Paratext 8 username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should only be used in secure environments.
 
 As soon as the Paratext username and registration code is validated. A [projects](https://data-access-dev.paratext.org/#getProjects) API call provides a list of projects in which the current user is a member. Hovering over each project will display its project type, Mercurial tip id of the project's repository on the Send/Receive server, and the project's id.
 
