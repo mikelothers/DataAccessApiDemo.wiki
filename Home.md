@@ -1,6 +1,6 @@
 # Welcome to the DataAccessApiDemo wiki!
 
-The DataAccessApiDemo demonstrates all the Data Access API calls. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS. This demo will help make GET/POST API calls for Scripture and notes data to the Data Access server. Data obtained via this API, whether Scripture text or notes data, are in XML format. This demo also demonstrates other calls provided in the API.
+The DataAccessApiDemo demonstrates all the Data Access API calls. One requirement to use this app is a valid Paratext 8 username and registration code. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS. This demo will help make GET/POST API calls for Scripture and notes data to the Data Access server. Data obtained via this API, whether Scripture text or notes data, are in XML format. This demo also demonstrates other calls provided in the API.
 
 ## Installation in Windows
 1. Download and install [NodeJs](https://nodejs.org/en/download)
