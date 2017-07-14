@@ -10,6 +10,7 @@ Add the path to npm in your settings. On my system: C:\Program Files\nodejs
 
 Install electron from a command shell (which is running as administrator):
 * npm install electron --save-dev
+
 For more details on installing electron see https://www.npmjs.com/package/electron.
 
 Add directory containing electron.exe to your path. On my system: C:\Program Files\nodejs\node_modules\electron\dist
