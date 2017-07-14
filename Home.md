@@ -5,15 +5,15 @@ The DataAccessApiDemo demonstrates all the Data Access API calls. It is written 
 ## Installation in Windows
 1. Download and install [NodeJs](https://nodejs.org/en/download)
 
-2. Add the path to npm in your settings. On my system: _C:\Program Files\nodejs_
+2. Add the directory containing *npm* in your settings. On my system: _C:\Program Files\nodejs_
 
 
-3. Install electron from a command shell (which is running as administrator):
+3. Install *electron* from a command shell (which is running as administrator):
    * _npm install electron --save-dev_
 
    For more details on installing electron see https://www.npmjs.com/package/electron.
 
-4. Add directory containing electron.exe to your path. On my system: _C:\Program Files\nodejs\node_modules\electron\dist_
+4. Add the directory containing electron.exe to your path. On my system: _C:\Program Files\nodejs\node_modules\electron\dist_
 
 5. Download and extract the ZIP file or clone the DataAccessApiDemo source code
 
@@ -25,7 +25,7 @@ The DataAccessApiDemo demonstrates all the Data Access API calls. It is written 
 
 ## Data Access API calls
 
-When you click on "Enter Paratext Registration", enter your Paratext username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should be used in secure environments.
+When you click on "Enter Paratext Registration", enter your Paratext username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should only be used in secure environments.
 
 As soon as the Paratext username and registration code is validated. A [projects](https://data-access-dev.paratext.org/#getProjects) API call provides a list of projects in which this user is a member. Hovering over each project will display its project type, Mercurial tip id of the project's repository on the Send/Receive server, and the project's id.
 
@@ -48,4 +48,4 @@ Any modification of the XML displayed in the app will cause the *Save Data* butt
 * a [POST text](https://data-access-dev.paratext.org/#postText) API call will be made for Scripture data or
 * a [POST notes](https://data-access-dev.paratext.org/#postNotes) API call will be made for notes data.
 
-Click the *Save Data* button to make the API call. If the POST completes successfully, a dialog will appear notifying the new Mercurial tip id of the Paratext project. Otherwise, a dialog with an error message will appear. For example, the currently-authenticated user may not have permission to POST the specified Scripture text.
+Click the *Save Data* button to make the POST API call. If the POST completes successfully, a dialog will appear notifying the user of the new Mercurial tip id of the Paratext project. Otherwise, a dialog with an error message will appear. One possible error is that the currently-authenticated user may not have permission to POST the specified Scripture text.
