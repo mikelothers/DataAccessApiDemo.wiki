@@ -1,6 +1,6 @@
 # Welcome to the DataAccessApiDemo wiki!
 
-The DataAccessApiDemo demonstrates all the Data Access API calls. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS. This demo will help make GET/POST API calls for Scripture and notes data to the Data Access server. Data obtained via this API (whether Scripture text or notes data) are in XML format. This demo also demonstrates other calls provided in the API.
+The DataAccessApiDemo demonstrates all the Data Access API calls. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS. This demo will help make GET/POST API calls for Scripture and notes data to the Data Access server. Data obtained via this API, whether Scripture text or notes data, are in XML format. This demo also demonstrates other calls provided in the API.
 
 ## Installation in Windows
 1. Download and install [NodeJs](https://nodejs.org/en/download)
@@ -40,9 +40,9 @@ When the user clicks on the *Request type*, a server request is selected.
 * notes within a chapter/verse range, and/or 
 * notes created on or after a specified date.
 
-After options for either are selected, the user may click on *Get Data* in the top panel of the app to make a [get text](https://data-access-dev.paratext.org/#getText) or [get notes](https://data-access-dev.paratext.org/#getNotes) API call. The XML format of the requested data will be displayed in the right-hand column of the app. If there is a problem with the get request, an error dialog will appear.
+After options for either are selected, the user may click on *Get Data* in the top panel of the app to make a [get text](https://data-access-dev.paratext.org/#getText) or [get notes](https://data-access-dev.paratext.org/#getNotes) API call. The XML format of the requested data will be displayed in the right-hand column of the app. If there is a problem with the GET API call, an error dialog will appear.
 
-If the user requested Scripture text, the *Check Revisions* button will appear in the top panel. A click on this button will make a [revisions](https://data-access-dev.paratext.org/#getRevisions) API call to get the Mercurial revision of each chapter in the book. A dialog will appear displaying whether one or more chapters in the book have been modified (or deleted) on the Send/Receive server since the Scripture book text was obtained.
+If the user requested Scripture text, the *Check Revisions* button will appear in the top panel. A click on this button will make a [revisions](https://data-access-dev.paratext.org/#getRevisions) API call to get the Mercurial revision of each chapter in the book. A dialog will appear displaying whether one or more chapters in the book have been modified (or deleted) on the Send/Receive server since the Scripture book text was obtained with the GET API call.
 
 Any modification of the XML displayed in the app will cause the *Save Data* button to appear. Hovering over this button will display the post command in a tooltip:
 * a [POST text](https://data-access-dev.paratext.org/#postText) API call will be made for Scripture data or
