@@ -27,11 +27,11 @@ The DataAccessApiDemo demonstrates all the Data Access API calls. One requiremen
 
 When clicking on "Enter Paratext Registration", enter a valid Paratext 8 username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should only be used in secure environments.
 
-As soon as the Paratext username and registration code is validated. A [projects](https://data-access-dev.paratext.org/#getProjects) API call provides a list of projects in which the current user is a member. Hovering over each project will display its project type, Mercurial tip id of the project's repository on the Send/Receive server, and the project's id.
+As soon as the Paratext username and registration code is validated. A [projects](https://data-access-dev.paratext.org/#getProjects) API call provides a list of projects in which the current user is a member. Hovering over the name of each project in the list will display its project type, the Mercurial tip id of the project's repository on the Send/Receive server, and the project's id.
 
 When the user clicks on a project, a [books](https://data-access-dev.paratext.org/#getBooks) API call provides a list of all the books that are available in the selected project.
 
-When the user clicks on the *Request type*, a server request is selected. 
+When the user clicks on the *Request type* (either for Scripture text or notes), the top panel of the app will display a GET API call. 
 
 [Scripture text GET requests](https://data-access-dev.paratext.org/#getText) may (optionally) specify a chapter.
 
@@ -40,7 +40,7 @@ When the user clicks on the *Request type*, a server request is selected.
 * only notes within a chapter/verse range, and/or 
 * only notes created on or after a specified date.
 
-After options for either are selected, the user may click on *Get Data* in the top panel of the app to make a [get text](https://data-access-dev.paratext.org/#getText) or [get notes](https://data-access-dev.paratext.org/#getNotes) API call. The XML format of the requested data will be displayed in the right-hand column of the app. If there is a problem with the GET API call, an error dialog will appear.
+After options for either Scripture or notes are selected, the user may click on *Get Data* in the top panel of the app to make a [get text](https://data-access-dev.paratext.org/#getText) or [get notes](https://data-access-dev.paratext.org/#getNotes) API call. If the call is successful, the XML format of the requested data will be displayed in the right-hand column of the app. If there is a problem with the GET API call, an error dialog will appear.
 
 If the user requested Scripture text, the *Check Revisions* button will appear in the top panel. A click on this button will make a [revisions](https://data-access-dev.paratext.org/#getRevisions) API call to get the Mercurial revision of each chapter in the book. A dialog will appear displaying whether one or more chapters in the book have been modified (or deleted) on the Send/Receive server since the Scripture book text was obtained with the GET API call.
 
