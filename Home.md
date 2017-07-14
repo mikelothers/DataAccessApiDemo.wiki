@@ -1,6 +1,6 @@
 # Welcome to the DataAccessApiDemo wiki!
 
-The DataAccessApiDemo demonstrates all the Data Access API calls. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS.
+The DataAccessApiDemo demonstrates all the Data Access API calls. It is written in [Electron](https://electron.atom.io/), a cross platform environment for apps written in JavaScript, HTML, and CSS. This demo will help make GET/POST API calls for Scripture and notes data to the Data Access server. Data from the Data Access server (whether Scripture text or notes data) are in XML format. This demo also demonstrates other calls provided in the API.
 
 ## Installation in Windows
 1. Download and install [NodeJs](https://nodejs.org/en/download)
@@ -22,3 +22,30 @@ The DataAccessApiDemo demonstrates all the Data Access API calls. It is written 
 
 7. Run the DataAccessApiDemo app:
    * _npm start_
+
+## Data Access API calls
+
+When you click on "Enter Paratext Registration", enter your Paratext username and registration code. When the user clicks on "Submit", [a call to the Paratext registry server](https://data-access-dev.paratext.org/#authentication) will provide a JSON Web Token (JWT) that will provide authentication for subsequent API calls to the Data Access server. The JWT is valid for 20 minutes. It is possible to obtain a permanent token but that should be used in secure environments.
+
+As soon as the Paratext username and registration code is validated. A [projects](https://data-access-dev.paratext.org/#getProjects) API call provides a list of projects in which this user is a member. Hovering over each project will display its project type, Mercurial tip id of the project's repository on the Send/Receive server, and the project's id.
+
+When the user clicks on a project, a [books](https://data-access-dev.paratext.org/#getBooks) API call provides a list of all the books that are available in the selected project.
+
+When the user clicks on the *Request type*, a server request is selected. 
+
+[Scripture text GET requests](https://data-access-dev.paratext.org/#getText) may (optionally) specify a chapter.
+
+[Notes GET requests](https://data-access-dev.paratext.org/#getNotes) may (optionally) specify whether to get:
+* only unresolved notes, 
+* notes within a chapter/verse range, and/or 
+* notes created on or after a specified date.
+
+After options for either are selected, the user may click on *Get Data* in the top panel of the app to make a [get text](https://data-access-dev.paratext.org/#getText) or [get notes](https://data-access-dev.paratext.org/#getNotes) API call. The XML format of the requested data will be displayed in the right-hand column of the app. If there is a problem with the get request, an error dialog will appear.
+
+If the user requested Scripture text, the *Check Revisions* button will appear in the top panel. A click on this button will make a [revisions](https://data-access-dev.paratext.org/#getRevisions) API call to get the Mercurial revision of each chapter in the book. A dialog will appear displaying whether one or more chapters in the book have been modified (or deleted) on the Send/Receive server since the Scripture book text was obtained.
+
+Any modification of the XML displayed in the app will cause the *Save Data* button to appear. Hovering over this button will display the post command in a tooltip:
+* a [POST text](https://data-access-dev.paratext.org/#postText) API call will be made for Scripture data or
+* a [POST notes](https://data-access-dev.paratext.org/#postNotes) API call will be made for notes data.
+
+Click the *Save Data* button to make the API call. If the POST completes successfully, a dialog will appear notifying the new Mercurial tip id of the Paratext project. Otherwise, a dialog with an error message will appear. For example, the currently-authenticated user may not have permission to POST the specified Scripture text.
